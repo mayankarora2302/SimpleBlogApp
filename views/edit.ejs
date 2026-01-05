@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Blog</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <button id="theme-toggle">🌙 Toggle Dark Mode</button>
+    <script src="/theme.js"></script>
+
+
+  <h1>Edit Blog</h1>
+
+  <form action="/blogs/<%= blog.id %>/update" method="POST">
+    <div>
+      <label>Title</label><br>
+      <input type="text" name="title" value="<%= blog.title %>" required>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Content</label><br>
+      <textarea name="content" rows="10" cols="40" required><%= blog.content %></textarea>
+    </div>
+
+    <br>
+
+    <button type="submit">Update</button>
+  </form>
+
+  <br>
+  <a href="/blogs/<%= blog.id %>">⬅ Cancel</a>
+  <!-- <script src="/theme.js"></script> -->
+
+
+</body>
+</html>

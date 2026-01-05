@@ -1,0 +1,102 @@
+
+
+:root {
+  --bg: #f9f9f9;
+  --text: #222;
+  --card: #ffffff;
+  --border: #ddd;
+  --link: #0066cc;
+  --btn: #0066cc;
+  --btn-hover: #004c99;
+}
+
+body.dark {
+  --bg: #121212;
+  --text: #eaeaea;
+  --card: #1e1e1e;
+  --border: #333;
+  --link: #4da3ff;
+  --btn: #4da3ff;
+  --btn-hover: #1e7dd7;
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* HEADINGS */
+h1, h2 {
+  color: var(--text);
+}
+
+/* LINKS */
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* CARDS */
+div {
+  background: var(--card);
+  padding: 15px 20px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* FORMS */
+form {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+/* BUTTONS */
+button {
+  background: var(--btn);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--btn-hover);
+}
+
+/* DELETE */
+form[action*="delete"] button {
+  background: #cc0000;
+}
+
+/* SMALL */
+small {
+  color: #888;
+}
